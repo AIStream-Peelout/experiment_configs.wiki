@@ -21,4 +21,4 @@
 - Once experiment started GH bot would comment back with a link to Wandb sweep page. 
 
 ### Code Quality
-- C
+- Code tests would check that experiment parameters make sense and all params in sweep config are used in flow_config.json. 
